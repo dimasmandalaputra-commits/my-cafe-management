@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-[#cab39b]/20;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-light-gray font-inter text-slate-800 antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(199, 154, 104, 0.2), transparent 28%),
+      radial-gradient(circle at bottom right, rgba(140, 157, 139, 0.18), transparent 24%),
+      linear-gradient(145deg, #fbf7f1 0%, #f3eae0 54%, #ebdfd3 100%);
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    @apply outline-none;
+  }
+
+  ::selection {
+    background: rgba(199, 154, 104, 0.22);
+    color: #2f241d;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply border border-[#ceb79e]/30 bg-[rgba(255,250,244,0.72)] backdrop-blur-xl shadow-glass;
+  }
+
+  .glass-card {
+    @apply glass rounded-[28px];
+  }
+
+  .glass-button {
+    @apply glass rounded-2xl transition-all duration-200 hover:-translate-y-0.5 hover:scale-[1.01];
+  }
+
+  .glass-input {
+    @apply w-full rounded-2xl border border-[#ceb79e]/30 bg-[rgba(255,251,246,0.84)] px-4 py-3 text-sm text-slate-800 placeholder:text-[#9d8a7d] backdrop-blur-md transition-all duration-200 focus:border-soft-blue/70 focus:bg-[rgba(255,255,255,0.96)] focus:ring-2 focus:ring-soft-blue/15;
+  }
+
+  .page-shell {
+    @apply min-h-screen bg-soft-grid [background-size:20px_20px];
+    background-image:
+      linear-gradient(145deg, rgba(252, 248, 242, 0.98) 0%, rgba(243, 235, 225, 0.98) 42%, rgba(236, 226, 215, 1) 100%),
+      radial-gradient(circle at top right, rgba(199, 154, 104, 0.16), transparent 22%),
+      radial-gradient(circle at bottom left, rgba(140, 157, 139, 0.12), transparent 24%),
+      radial-gradient(circle at 1px 1px, rgba(199, 154, 104, 0.08) 1px, transparent 0);
+  }
+
+  .section-title {
+    @apply font-poppins text-xl font-semibold text-slate-800;
+  }
+
+  .premium-highlight {
+    @apply inline-flex items-center rounded-full border border-[#ceb79e]/30 bg-[rgba(199,154,104,0.12)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-[#8f643b];
+  }
+}
+
+.page-shell .text-slate-50,
+.page-shell .text-slate-100 {
+  color: #31261f !important;
+}
+
+.page-shell .text-slate-200,
+.page-shell .text-slate-300 {
+  color: #51443a !important;
+}
+
+.page-shell .text-slate-800,
+.page-shell .text-slate-700 {
+  color: #31261f !important;
+}
+
+.page-shell .text-slate-600,
+.page-shell .text-slate-500 {
+  color: #6f6258 !important;
+}
+
+.page-shell .text-slate-400 {
+  color: #8a7c6f !important;
+}
+
+.page-shell .border-white\/10,
+.page-shell .border-white\/20,
+.page-shell .border-white\/30 {
+  border-color: rgba(160, 133, 107, 0.22) !important;
+}
+
+.page-shell .bg-white\/30,
+.page-shell .bg-white\/25,
+.page-shell .bg-white\/20,
+.page-shell .bg-white\/15,
+.page-shell .bg-white\/10 {
+  background-color: rgba(255, 251, 246, 0.68) !important;
+}
+
+.page-shell .bg-slate-950\/70,
+.page-shell .bg-slate-950\/60,
+.page-shell .bg-slate-950\/45,
+.page-shell .bg-slate-900\/70,
+.page-shell .bg-slate-900\/65,
+.page-shell .bg-slate-900\/60,
+.page-shell .bg-slate-800\/80 {
+  background-color: rgba(168, 140, 112, 0.14) !important;
+}
+
+.flatpickr-calendar {
+  border-radius: 1rem !important;
+  border: 1px solid rgba(206, 183, 158, 0.45) !important;
+  backdrop-filter: blur(16px);
+  background: rgba(255, 251, 246, 0.96) !important;
+  box-shadow: 0 20px 50px rgba(113, 87, 63, 0.16) !important;
+}
